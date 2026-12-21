@@ -1,0 +1,10 @@
+[workspace]
+resolver = "3"
+members = ["apps/*", "crates/*"]
+
+[workspace.package]
+edition = "2024"
+
+[workspace.dependencies]
+gpui = "0.3.0"
+gpui_platform = "0.3.0"

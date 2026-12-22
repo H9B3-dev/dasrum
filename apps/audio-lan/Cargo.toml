@@ -1,0 +1,10 @@
+[package]
+name = "audio-lan"
+version = "0.1.0"
+edition.workspace = true
+
+[dependencies]
+audio-engine = { path = "../../crates/audio-engine" }
+cpal = "0.18"
+rtrb = "0.4"
+str0m = { version = "0.26", default-features = false, features = ["rust-crypto"] }

@@ -14,6 +14,7 @@ use str0m::{
     net::{Protocol, Receive},
 };
 
+// Keep the negotiated channel label compatible with existing clients.
 const LABEL: &str = "dasrum-pcm-v1";
 const MAX_SDP_BYTES: usize = 16_384;
 const MAX_RECEIVED: usize = 32;

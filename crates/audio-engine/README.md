@@ -1,4 +1,4 @@
-# Dasrum PCM engine
+# kmm PCM engine
 
 `PcmEngine` holds one local capture stream and four remote playout slots. It
 uses 48 kHz mono, signed 16-bit PCM. Select 60 or 120 samples per network

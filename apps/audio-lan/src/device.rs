@@ -79,7 +79,7 @@ impl DeviceWorker {
         let mute = Arc::new(AtomicBool::new(false));
         let callback_mute = Arc::clone(&mute);
         thread::Builder::new()
-            .name("dasrum-devices".into())
+            .name("kmm-devices".into())
             .spawn(move || {
                 let mut devices = AudioDevices::new(quantum);
                 devices.output_muted = callback_mute;

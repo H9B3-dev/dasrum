@@ -21,7 +21,7 @@ pub(crate) fn open(cx: &mut App) -> Task<gpui::Result<WindowHandle<Workspace>>> 
         size(px(1220.), px(776.)),
         Some(size(px(900.), px(560.))),
         TitlebarOptions {
-            title: Some("Dasrum".into()),
+            title: Some(crate::APP_NAME.into()),
             appears_transparent: cfg!(target_os = "windows"),
             ..Default::default()
         },

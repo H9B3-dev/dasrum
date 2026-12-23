@@ -207,7 +207,7 @@ fn main() -> ExitCode {
     // Initializing the WebRTC session requires more stack space than the
     // Windows executable's default main thread provides in debug builds.
     match thread::Builder::new()
-        .name("dasrum-audio".into())
+        .name("kmm-audio".into())
         .stack_size(4 * 1024 * 1024)
         .spawn(|| run().map_err(|error| error.to_string()))
     {

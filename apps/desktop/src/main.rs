@@ -6,6 +6,8 @@ mod workspace;
 
 use gpui::{App, QuitMode};
 
+const APP_NAME: &str = env!("CARGO_PKG_NAME");
+
 fn main() {
     gpui_platform::application()
         .with_quit_mode(QuitMode::LastWindowClosed)
@@ -22,7 +24,7 @@ fn main() {
                     });
                 }
                 Err(error) => {
-                    eprintln!("Dasrum 창을 열 수 없습니다. {error}");
+                    eprintln!("{APP_NAME} 창을 열 수 없습니다. {error}");
                     cx.update(|cx| cx.quit());
                 }
             })

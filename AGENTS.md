@@ -1,6 +1,6 @@
-# Dasrum
+# kmm
 
-Dasrum is a Rust-based online music collaboration platform focused on
+kmm is a Rust-based online music collaboration platform focused on
 ultra-low-latency audio communication, multi-user sessions, and adaptive
 audio synchronization.
 
